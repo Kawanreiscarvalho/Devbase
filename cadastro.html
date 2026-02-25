@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Devbase</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <a href="index.html" class="logo">
+                <i class="fas fa-code"></i>
+                <span class="logo-text">Dev<span class="logo-highlight">base</span></span>
+            </a>
+            <h1>Crie sua conta</h1>
+            <p>Junte-se à comunidade de aprendizado de programação</p>
+        </div>
+        
+        <div class="auth-card">
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="name">Nome completo</label>
+                    <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+                    <div class="input-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="form-hint">Mínimo de 3 caracteres</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    <div class="input-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="form-hint">Usaremos para login e comunicação</div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password">Senha</label>
+                        <input type="password" id="password" name="password" placeholder="Sua senha" required>
+                        <div class="input-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <button type="button" class="toggle-password" data-target="password">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                        <div class="form-hint">Mínimo 6 caracteres</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirmar senha</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirme sua senha" required>
+                        <div class="input-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <button type="button" class="toggle-password" data-target="confirmPassword">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="terms" required>
+                        <span class="checkmark"></span>
+                        Eu concordo com os <a href="#" class="terms-link">Termos de Serviço</a> e <a href="#" class="terms-link">Política de Privacidade</a>
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="newsletter" checked>
+                        <span class="checkmark"></span>
+                        Desejo receber novidades sobre novos cursos e atualizações
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-auth">Criar conta</button>
+                
+                <div class="auth-divider">
+                    <span>ou</span>
+                </div>
+                
+                <div class="auth-footer">
+                    <p>Já tem uma conta? <a href="login.html">Faça login aqui</a></p>
+                    <a href="index.html" class="back-home">
+                        <i class="fas fa-arrow-left"></i> Voltar para a página inicial
+                    </a>
+                </div>
+            </form>
+            
+            <!-- Notificação de sucesso/erro -->
+            <div id="messageContainer" class="message-container" style="display: none;"></div>
+        </div>
+        
+        <!-- Benefícios do cadastro -->
+        <div class="benefits-section">
+            <h3><i class="fas fa-gift"></i> O que você ganha ao se cadastrar?</h3>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <i class="fas fa-road"></i>
+                    <h4>Acesso a 5 cursos completos</h4>
+                    <p>HTML, CSS, JavaScript, Python e SQL com 12 fases cada</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-code"></i>
+                    <h4>Editor de código integrado</h4>
+                    <p>Escreva e execute código diretamente no navegador</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Acompanhe seu progresso</h4>
+                    <p>Dashboard completo com suas conquistas e evolução</p>
+                </div>
+                <div class="benefit">
+                    <i class="fas fa-database"></i>
+                    <h4>Preparado para o futuro</h4>
+                    <p>Seu progresso será migrado para nosso banco de dados em breve</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/cadastro.js"></script>
+</body>
+</html>

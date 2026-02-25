@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CodeDex</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-header">
+            <a href="index.html" class="logo">
+                <i class="fas fa-code"></i>
+                <span class="logo-text">Code<span class="logo-highlight">Dex</span></span>
+            </a>
+            <h1>Entrar na Plataforma</h1>
+            <p>Entre com suas credenciais para acessar seus cursos</p>
+        </div>
+        
+        <div class="auth-card">
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    <div class="input-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="Sua senha" required>
+                    <div class="input-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <button type="button" class="toggle-password" id="togglePassword">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="rememberMe">
+                        <span class="checkmark"></span>
+                        Lembrar-me
+                    </label>
+                    <a href="#" class="forgot-password">Esqueceu a senha?</a>
+                </div>
+                
+                <button type="submit" class="btn-auth">Entrar</button>
+                
+                <div class="auth-divider">
+                    <span>ou</span>
+                </div>
+                
+                <div class="auth-footer">
+                    <p>Não tem uma conta? <a href="cadastro.html">Cadastre-se agora</a></p>
+                    <a href="index.html" class="back-home">
+                        <i class="fas fa-arrow-left"></i> Voltar para a página inicial
+                    </a>
+                </div>
+            </form>
+            
+            <!-- Notificação de erro -->
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+        </div>
+        
+        <!-- Informações de demonstração -->
+        <div class="demo-info">
+            <h3><i class="fas fa-info-circle"></i> Demonstração</h3>
+            <p>Esta é uma versão local da plataforma. Os dados são armazenados no localStorage do navegador.</p>
+            <p><strong>Para testar:</strong> Use qualquer e-mail válido e senha com pelo menos 6 caracteres.</p>
+            <p><strong>Futura integração:</strong> Este formulário será conectado a uma API de autenticação com banco de dados SQL.</p>
+        </div>
+    </div>
+    
+    <script src="js/login.js"></script>
+</body>
+</html>

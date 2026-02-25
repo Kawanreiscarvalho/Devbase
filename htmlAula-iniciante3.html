@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Iniciante - Fase 3 | DevBase</title>
+    <link rel="stylesheet" href="css/htmlAula-iniciante3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/theme/dracula.min.css">
+</head>
+<body>
+    <!-- Cabeçalho da aula -->
+    <header class="lesson-header">
+        <div class="container">
+            <div class="header-top">
+                <a href="cursos.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Voltar aos Cursos
+                </a>
+                <div class="user-menu">
+                    <span id="userName">Usuário</span>
+                    <button id="logoutBtn" class="btn-logout">Sair</button>
+                </div>
+            </div>
+            
+            <div class="course-info">
+                <div class="course-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <div class="course-details">
+                    <h1>HTML Iniciante</h1>
+                    <p>Fase <span id="currentPhase">3</span> de 12</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="courseProgress" style="width: 25%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="lesson-container">
+        <div class="container">
+            <!-- Barra de fases -->
+            <div class="phases-bar">
+                <div class="phases-container" id="phasesList">
+                    <!-- Fases serão geradas dinamicamente via JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Conteúdo principal da aula -->
+            <div class="lesson-content">
+                <!-- Coluna da esquerda: Teoria -->
+                <div class="theory-column">
+                    <div class="theory-card">
+                        <h2>Fase 3: Links e Imagens em HTML</h2>
+                        <div class="lesson-meta">
+                            <span><i class="fas fa-clock"></i> 20-25 minutos</span>
+                            <span><i class="fas fa-star"></i> Fácil</span>
+                        </div>
+                        
+                        <div class="theory-section">
+                            <h3><i class="fas fa-link"></i> Links em HTML</h3>
+                            <p>Links (hyperlinks) são a essência da web. Eles permitem navegar entre páginas e recursos.</p>
+                            <p>A tag <code>&lt;a&gt;</code> (âncora) é usada para criar links:</p>
+<pre><code>&lt;a href="https://www.dexample.com"&gt;Visite nosso site&lt;/a&gt;</code></pre>
+                            <p><strong>Atributos importantes:</strong></p>
+                            <ul>
+                                <li><code>href</code>: Especifica o URL de destino</li>
+                                <li><code>target</code>: Define como abrir o link (_blank, _self, _parent, _top)</li>
+                                <li><code>title</code>: Texto que aparece ao passar o mouse</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="theory-section">
+                            <h3><i class="fas fa-image"></i> Imagens em HTML</h3>
+                            <p>A tag <code>&lt;img&gt;</code> é usada para inserir imagens em páginas HTML.</p>
+<pre><code>&lt;img src="imagem.jpg" alt="Descrição da imagem" width="300" height="200"&gt;</code></pre>
+                            <p><strong>Atributos importantes:</strong></p>
+                            <ul>
+                                <li><code>src</code>: Caminho da imagem (URL ou arquivo local)</li>
+                                <li><code>alt</code>: Texto alternativo (acessibilidade e SEO)</li>
+                                <li><code>width</code> e <code>height</code>: Dimensões da imagem</li>
+                                <li><code>title</code>: Texto que aparece ao passar o mouse</li>
+                            </ul>
+                            <div class="hint">
+                                <i class="fas fa-lightbulb"></i>
+                                <p><strong>Importante:</strong> O atributo <code>alt</code> é OBRIGATÓRIO para acessibilidade!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="theory-section">
+                            <h3><i class="fas fa-code"></i> Exemplos Práticos</h3>
+                            <p><strong>Link para outra página:</strong></p>
+<pre><code>&lt;a href="sobre.html"&gt;Saiba mais sobre nós&lt;/a&gt;</code></pre>
+                            
+                            <p><strong>Link que abre em nova aba:</strong></p>
+<pre><code>&lt;a href="https://www.google.com" target="_blank"&gt;Buscar no Google&lt;/a&gt;</code></pre>
+                            
+                            <p><strong>Imagem local:</strong></p>
+<pre><code>&lt;img src="foto-perfil.jpg" alt="Minha foto de perfil"&gt;</code></pre>
+                            
+                            <p><strong>Imagem da web:</strong></p>
+<pre><code>&lt;img src="https://via.placeholder.com/300x200" alt="Imagem exemplo"&gt;</code></pre>
+                            
+                            <p><strong>Link com imagem:</strong></p>
+<pre><code>&lt;a href="produto.html"&gt;
+    &lt;img src="produto.jpg" alt="Produto XYZ"&gt;
+&lt;/a&gt;</code></pre>
+                        </div>
+                        
+                        <div class="theory-section">
+                            <h3><i class="fas fa-tasks"></i> Sua Tarefa</h3>
+                            <p>Complete o código HTML abaixo para criar:</p>
+                            <ol>
+                                <li>Um <strong>link</strong> que leve para "https://www.dexample.com" com o texto "Visite a DevBase"</li>
+                                <li>Uma <strong>imagem</strong> usando o URL "https://via.placeholder.com/400x200" com texto alternativo "Imagem de exemplo"</li>
+                                <li><strong>Opcional:</strong> Um link que use uma imagem como clique (imagem dentro de um link)</li>
+                            </ol>
+                            
+                            <div class="example">
+                                <h4><i class="fas fa-eye"></i> Exemplo de Solução:</h4>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Links e Imagens&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Minha Página com Links e Imagens&lt;/h1&gt;
+    
+    &lt;!-- Link para DevBase --&gt;
+    &lt;a href="https://www.dexample.com"&gt;Visite a DevBase&lt;/a&gt;
+    
+    &lt;br&gt;&lt;br&gt;
+    
+    &lt;!-- Imagem de exemplo --&gt;
+    &lt;img src="https://via.placeholder.com/400x200" 
+         alt="Imagem de exemplo"&gt;
+    
+    &lt;br&gt;&lt;br&gt;
+    
+    &lt;!-- Link com imagem (opcional) --&gt;
+    &lt;a href="https://www.dexample.com" target="_blank"&gt;
+        &lt;img src="https://via.placeholder.com/150x50/4361ee/ffffff?text=Clique+aqui" 
+             alt="Clique para visitar"&gt;
+    &lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            </div>
+                            
+                            <div class="hint">
+                                <i class="fas fa-lightbulb"></i>
+                                <p><strong>Dica 1:</strong> Para a imagem, use o atributo <code>alt</code> com uma descrição significativa.</p>
+                                <p><strong>Dica 2:</strong> Links podem ter o atributo <code>target="_blank"</code> para abrir em nova aba.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="navigation-buttons">
+                        <button class="btn-prev" id="prevPhaseBtn">
+                            <i class="fas fa-arrow-left"></i> Fase Anterior
+                        </button>
+                        <button class="btn-next" id="nextPhaseBtn" disabled>
+                            Próxima Fase <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Coluna da direita: Editor de código -->
+                <div class="editor-column">
+                    <div class="editor-container">
+                        <div class="editor-header">
+                            <div class="editor-title">
+                                <i class="fab fa-html5"></i> links-imagens.html
+                            </div>
+                            <div class="editor-actions">
+                                <button class="btn-run" id="runCodeBtn">
+                                    <i class="fas fa-play"></i> Executar Código
+                                </button>
+                                <button class="btn-reset" id="resetCodeBtn">
+                                    <i class="fas fa-redo"></i> Reiniciar
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="code-editor">
+                            <textarea id="codeEditor" name="code" rows="15"><!DOCTYPE html>
+<html>
+<head>
+    <title>Links e Imagens</title>
+</head>
+<body>
+    <h1>Explorando Links e Imagens</h1>
+    
+    <!-- Adicione um link abaixo -->
+    
+    
+    <!-- Adicione uma imagem abaixo -->
+    
+    
+    <!-- Opcional: Link com imagem -->
+    
+</body>
+</html></textarea>
+                        </div>
+                        
+                        <div class="editor-output">
+                            <div class="output-header">
+                                <i class="fas fa-terminal"></i> Resultado
+                                <button class="btn-clear-output" id="clearOutputBtn">
+                                    <i class="fas fa-trash"></i> Limpar
+                                </button>
+                            </div>
+                            <div class="output-content" id="outputContent">
+                                <div class="output-placeholder">
+                                    <i class="fas fa-play-circle"></i>
+                                    <p>Clique em "Executar Código" para ver o resultado do seu HTML aqui.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="validation-result" id="validationResult">
+                            <div class="result-placeholder">
+                                <i class="fas fa-check-circle"></i>
+                                <p>Execute seu código para verificar se está correto.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="editor-help">
+                        <h3><i class="fas fa-question-circle"></i> Como funciona esta fase?</h3>
+                        <p>1. Crie um link usando a tag <code>&lt;a&gt;</code> com <code>href="https://www.dexample.com"</code></p>
+                        <p>2. Adicione uma imagem usando a tag <code>&lt;img&gt;</code> com o src fornecido</p>
+                        <p>3. Não se esqueça do atributo <code>alt</code> na imagem</p>
+                        <p>4. Execute o código para testar</p>
+                        <p>5. O sistema verificará se seu código está correto</p>
+                        <p>6. Se tudo estiver certo, a Fase 4 será desbloqueada!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer da aula -->
+    <footer class="lesson-footer">
+        <div class="container">
+            <p>DevBase Platform - Curso HTML Iniciante - Fase 3: Links e Imagens</p>
+            <p class="tech-note">
+                <strong>URLs utilizadas nesta fase:</strong> Todos os links e imagens usam URLs públicas e seguras.
+                <span class="highlight">Próxima fase: Tabelas em HTML!</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/xml/xml.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/htmlmixed/htmlmixed.min.js"></script>
+    <script src="js/htmlAula-iniciante3.js"></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devbase - Aprenda Programação de Forma Interativa</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span class="logo-text">Dev<span class="logo-highlight">base</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#features">Recursos</a></li>
+                <li><a href="#courses">Cursos</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li class="auth-buttons">
+                    <a href="login.html" class="btn-login">Entrar</a>
+                    <a href="cadastro.html" class="btn-primary">Cadastre-se</a>
+                </li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Aprenda <span class="highlight">programação</span> de forma interativa</h1>
+                <p>Domine as linguagens de programação mais populares com nossa plataforma hands-on. Escreva código, receba feedback instantâneo e avance no seu ritmo.</p>
+                <div class="hero-buttons">
+                    <a href="cadastro.html" class="btn-primary btn-large">Começar Agora</a>
+                    <a href="#features" class="btn-secondary btn-large">Saiba Mais</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">Cursos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">60</span>
+                        <span class="stat-label">Fases</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Prático</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-editor-preview">
+                    <div class="editor-header">
+                        <div class="editor-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="editor-title">exercicio.js</div>
+                    </div>
+                    <div class="editor-content">
+                        <pre><code class="javascript">// Bem-vindo ao CodeDex!
+function saudacao(nome) {
+    return `Olá, ${nome}!`;
+}
+
+// Execute o código para ver o resultado
+console.log(saudacao("Programador"));</code></pre>
+                    </div>
+                    <div class="editor-output">
+                        <div class="output-header">Resultado</div>
+                        <div class="output-content">Olá, Programador!</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Como Funciona</h2>
+            <p class="section-subtitle">Uma experiência de aprendizado completa e interativa</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Editor Integrado</h3>
+                    <p>Escreva e execute código diretamente na plataforma, sem necessidade de instalar nada.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Validação Inteligente</h3>
+                    <p>Nosso sistema verifica automaticamente se seu código atende aos requisitos da fase.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Progresso Guiado</h3>
+                    <p>Avance fase a fase, desbloqueando novos conteúdos apenas após concluir cada etapa.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Conquistas</h3>
+                    <p>Ganhe badges e acompanhe seu progresso com indicadores visuais de conclusão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Cursos Disponíveis</h2>
+            <p class="section-subtitle">Escolha sua linguagem e comece sua jornada na programação</p>
+            <div class="courses-grid">
+                <div class="course-card" data-course="html">
+                    <div class="course-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML Iniciante</h3>
+                    <p>Domine a estrutura da web com 12 fases práticas de HTML.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-layer-group"></i> 12 Fases</span>
+                        <span><i class="fas fa-clock"></i> 8 horas</span>
+                    </div>
+                    <a href="cadastro.html" class="btn-course">Começar Curso</a>
+                </div>
+                <div class="course-card" data-course="css">
+                    <div class="course-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS Iniciante</h3>
+                    <p>Aprenda a estilizar páginas web com CSS de forma moderna.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-layer-group"></i> 12 Fases</span>
+                        <span><i class="fas fa-clock"></i> 10 horas</span>
+                    </div>
+                    <a href="cadastro.html" class="btn-course">Começar Curso</a>
+                </div>
+                <div class="course-card" data-course="javascript">
+                    <div class="course-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript Iniciante</h3>
+                    <p>Adicione interatividade às páginas web com JavaScript.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-layer-group"></i> 12 Fases</span>
+                        <span><i class="fas fa-clock"></i> 15 horas</span>
+                    </div>
+                    <a href="cadastro.html" class="btn-course">Começar Curso</a>
+                </div>
+                <div class="course-card" data-course="python">
+                    <div class="course-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python Iniciante</h3>
+                    <p>Introdução à programação com Python, linguagem versátil e poderosa.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-layer-group"></i> 12 Fases</span>
+                        <span><i class="fas fa-clock"></i> 12 horas</span>
+                    </div>
+                    <a href="cadastro.html" class="btn-course">Começar Curso</a>
+                </div>
+                <div class="course-card" data-course="sql">
+                    <div class="course-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL Iniciante</h3>
+                    <p>Aprenda a manipular bancos de dados com linguagem SQL.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-layer-group"></i> 12 Fases</span>
+                        <span><i class="fas fa-clock"></i> 9 horas</span>
+                    </div>
+                    <a href="cadastro.html" class="btn-course">Começar Curso</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Por que escolher o CodeDex?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Aprenda fazendo, não apenas assistindo</h3>
+                    <p>CodeDex é uma plataforma educacional focada em programação prática. Diferente de cursos tradicionais, aqui você escreve código desde o primeiro minuto.</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Ambiente de desenvolvimento integrado</li>
+                        <li><i class="fas fa-check"></i> Sistema de validação de código</li>
+                        <li><i class="fas fa-check"></i> Progresso salvo automaticamente</li>
+                        <li><i class="fas fa-check"></i> Preparado para integração com IA e APIs futuras</li>
+                    </ul>
+                    <p class="note"><strong>Nota:</strong> Esta versão funciona 100% localmente. O código está preparado para futura integração com banco de dados SQL e APIs backend.</p>
+                </div>
+                <div class="about-image">
+                    <div class="progress-chart">
+                        <div class="chart-title">Progresso do Curso</div>
+                        <div class="chart-bar">
+                            <div class="chart-fill" style="width: 75%"></div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Fase 1</span>
+                            <span>Fase 6</span>
+                            <span>Fase 12</span>
+                        </div>
+                        <div class="chart-stats">
+                            <div class="chart-stat">
+                                <span class="stat-value">9/12</span>
+                                <span class="stat-label">Fases concluídas</span>
+                            </div>
+                            <div class="chart-stat">
+                                <span class="stat-value">75%</span>
+                                <span class="stat-label">Progresso total</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span class="logo-text">Code<span class="logo-highlight">Dex</span></span>
+                    <p>Aprenda programação de forma prática e interativa.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="#courses">Cursos</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Cursos</h4>
+                    <ul>
+                        <li><a href="cadastro.html">HTML Iniciante</a></li>
+                        <li><a href="cadastro.html">CSS Iniciante</a></li>
+                        <li><a href="cadastro.html">JavaScript Iniciante</a></li>
+                        <li><a href="cadastro.html">Python Iniciante</a></li>
+                        <li><a href="cadastro.html">SQL Iniciante</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Desenvolvimento</h4>
+                    <p>Este projeto foi desenvolvido com HTML, CSS e JavaScript puro.</p>
+                    <p><strong>Pronto para integração com:</strong></p>
+                    <ul class="tech-list">
+                        <li>Banco de Dados SQL</li>
+                        <li>API Backend</li>
+                        <li>IA para correção de código</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 CodeDex Platform. Projeto educacional para aprendizado de programação.</p>
+                <p class="footer-note">Todas as funcionalidades funcionam localmente. Código bem comentado para futuras integrações.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

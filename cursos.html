@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Cursos - CodeDex</title>
+    <link rel="stylesheet" href="css/cursos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-code"></i>
+                <span class="logo-text">Code<span class="logo-highlight">Dex</span></span>
+            </a>
+            <div class="user-info">
+                <div class="user-greeting" id="userGreeting">Olá, </div>
+                <div class="user-avatar" id="userAvatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="user-menu-dropdown">
+                    <div class="dropdown-content">
+                        <a href="#" id="profileLink"><i class="fas fa-user-circle"></i> Meu Perfil</a>
+                        <a href="#" id="settingsLink"><i class="fas fa-cog"></i> Configurações</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Sair</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <div class="container">
+            <!-- Cabeçalho do Dashboard -->
+            <header class="dashboard-header">
+                <h1>Meus Cursos</h1>
+                <p class="dashboard-subtitle">Continue de onde parou ou comece um novo curso</p>
+                
+                <!-- Estatísticas do usuário -->
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number" id="coursesStarted">0</span>
+                            <span class="stat-label">Cursos Iniciados</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-flag-checkered"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number" id="phasesCompleted">0</span>
+                            <span class="stat-label">Fases Concluídas</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number" id="coursesCompleted">0</span>
+                            <span class="stat-label">Cursos Completos</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-number" id="completionRate">0%</span>
+                            <span class="stat-label">Taxa de Conclusão</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Cursos em andamento -->
+            <section class="courses-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-spinner"></i> Cursos em Andamento</h2>
+                    <p>Continue seu aprendizado de onde parou</p>
+                </div>
+                
+                <div class="courses-grid" id="ongoingCourses">
+                    <!-- Cursos em andamento serão carregados dinamicamente -->
+                    <div class="empty-state">
+                        <i class="fas fa-book"></i>
+                        <h3>Nenhum curso em andamento</h3>
+                        <p>Comece um novo curso abaixo para ver seu progresso aqui.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Todos os cursos disponíveis -->
+            <section class="courses-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-graduation-cap"></i> Todos os Cursos</h2>
+                    <p>Escolha um curso para começar sua jornada na programação</p>
+                </div>
+                
+                <div class="courses-grid" id="allCourses">
+                    <!-- Cursos serão carregados dinamicamente -->
+                </div>
+            </section>
+
+            <!-- Cursos concluídos -->
+            <section class="courses-section" id="completedSection" style="display: none;">
+                <div class="section-header">
+                    <h2><i class="fas fa-trophy"></i> Cursos Concluídos</h2>
+                    <p>Parabéns pelos cursos que você já completou!</p>
+                </div>
+                
+                <div class="courses-grid" id="completedCourses">
+                    <!-- Cursos concluídos serão carregados dinamicamente -->
+                </div>
+            </section>
+
+            <!-- Seção de conquistas -->
+            <section class="achievements-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-award"></i> Suas Conquistas</h2>
+                    <p>Badges e reconhecimentos pela sua dedicação</p>
+                </div>
+                
+                <div class="achievements-grid" id="achievementsList">
+                    <div class="achievement">
+                        <div class="achievement-icon locked">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h4>Primeiros Passos</h4>
+                        <p>Complete sua primeira fase</p>
+                    </div>
+                    <div class="achievement">
+                        <div class="achievement-icon locked">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Ritmo Acelerado</h4>
+                        <p>Complete 10 fases em um dia</p>
+                    </div>
+                    <div class="achievement">
+                        <div class="achievement-icon locked">
+                            <i class="fas fa-infinity"></i>
+                        </div>
+                        <h4>Dedicação Total</h4>
+                        <p>Estude por 7 dias consecutivos</p>
+                    </div>
+                    <div class="achievement">
+                        <div class="achievement-icon locked">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Mestre do HTML</h4>
+                        <p>Complete o curso de HTML</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Nota sobre integração futura -->
+            <div class="integration-note">
+                <h3><i class="fas fa-database"></i> Sistema de Progresso</h3>
+                <p>Atualmente, seu progresso está armazenado localmente no seu navegador.</p>
+                <p><strong>Futura integração:</strong> Em breve, seu progresso será sincronizado com nosso banco de dados SQL, permitindo que você acesse de qualquer dispositivo.</p>
+                <div class="integration-features">
+                    <span><i class="fas fa-check"></i> Preparado para API REST</span>
+                    <span><i class="fas fa-check"></i> Estrutura para banco de dados</span>
+                    <span><i class="fas fa-check"></i> Sistema de autenticação escalável</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="dashboard-footer">
+        <div class="container">
+            <p>CodeDex Platform - Dashboard de Cursos</p>
+            <p class="footer-note">Desenvolvido com HTML, CSS e JavaScript puro • Pronto para integração com backend</p>
+        </div>
+    </footer>
+
+    <!-- Modal de informações do curso -->
+    <div class="modal" id="courseModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalCourseTitle">Curso</h2>
+                <button class="modal-close" id="modalCloseBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="course-modal-info">
+                    <div class="modal-course-icon" id="modalCourseIcon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <div class="modal-stats">
+                        <div class="modal-stat">
+                            <span class="modal-stat-label">Fases</span>
+                            <span class="modal-stat-value" id="modalTotalPhases">12</span>
+                        </div>
+                        <div class="modal-stat">
+                            <span class="modal-stat-label">Duração</span>
+                            <span class="modal-stat-value" id="modalDuration">8-10h</span>
+                        </div>
+                        <div class="modal-stat">
+                            <span class="modal-stat-label">Dificuldade</span>
+                            <span class="modal-stat-value" id="modalDifficulty">Iniciante</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="modal-progress" id="modalProgressSection">
+                    <h3>Seu Progresso</h3>
+                    <div class="progress-bar-modal">
+                        <div class="progress-fill-modal" id="modalProgressFill"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span id="modalCompletedPhases">0</span> de <span id="modalTotalPhases2">12</span> fases concluídas
+                    </div>
+                </div>
+                
+                <div class="modal-description">
+                    <h3>Sobre este curso</h3>
+                    <p id="modalDescription">Descrição do curso será carregada aqui.</p>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="btn-continue" id="continueCourseBtn">
+                        <i class="fas fa-play"></i> Continuar Curso
+                    </button>
+                    <button class="btn-start" id="startCourseBtn">
+                        <i class="fas fa-rocket"></i> Começar Curso
+                    </button>
+                    <button class="btn-restart" id="restartCourseBtn">
+                        <i class="fas fa-redo"></i> Reiniciar Curso
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/cursos.js"></script>
+</body>
+</html>
